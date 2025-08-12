@@ -1,0 +1,14 @@
+package com.example.primer_microservicio;
+
+import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.RestController;
+
+@RestController
+public class PrimerMicroservicioController {
+
+    @GetMapping("/hola")
+    public String holaMundo() {
+        return "Hola, desde mi primer microservicio!";
+    }
+}
+
